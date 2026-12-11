@@ -1,0 +1,15 @@
+name: hello
+
+on:
+  workflow_dispatch: 
+  
+# Job tells what the workflow should do,there can be more than one jobs
+jobs:
+  say-hello:
+  #create an ephermal conatainer with ubuntu running 
+    runs-on: ubuntu-latest 
+    # ephermal conatainer will have to add some steps to run 
+
+    steps:
+     - name: Say hello to everyone 
+       run: echo "Hello Dosto"
